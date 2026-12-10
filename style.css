@@ -1,0 +1,12 @@
+body { margin: 0; font-family: Georgia, serif; background: #0f1b3d; color: #f5e9c8; line-height: 1.6; }
+nav { background: #08122b; padding: 12px; text-align: center; position: sticky; top: 0; }
+nav a { color: #f2c94c; margin: 0 14px; text-decoration: none; font-weight: bold; }
+nav a:hover { text-decoration: underline; }
+header, main { max-width: 900px; margin: 0 auto; padding: 24px; text-align: center; }
+img { max-width: 100%; border: 6px solid #f2c94c; }
+.button { display: inline-block; background: #f2c94c; color: #08122b; padding: 10px 22px; border-radius: 6px; text-decoration: none; font-weight: bold; }
+.zoom-box { overflow: hidden; display: inline-block; border: 6px solid #f2c94c; }
+.zoom-box img { border: none; display: block; transition: transform 0.2s; }
+.hint { font-size: 0.9em; font-style: italic; }
+footer { text-align: center; padding: 20px; font-size: 0.85em; }
+footer a { color: #f2c94c; }
